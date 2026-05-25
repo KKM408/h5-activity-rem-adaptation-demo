@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  height: 100%;
+  background: #0e0b1f;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* amfe-flexible 会动态修改 html font-size
+   375px 屏：font-size = 37.5px
+   750px 屏：font-size = 75px
+   所以 rem 单位会随屏幕等比缩放 */
+
+#app {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+}
